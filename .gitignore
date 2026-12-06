@@ -1,0 +1,7 @@
+/bin/
+/dist/
+/http-server-lab
+/http-server-lab.exe
+/http-server-lab-load
+/http-server-lab-load.exe
+*.pem
